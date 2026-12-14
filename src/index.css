@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Bebas";
+    src: url('./assets/Fonts/BebasNeue-Regular.ttf');
+}
+
+@font-face {
+    font-family: "inter";
+    src: url('./assets/Fonts/Inter/Inter_28pt-Regular.ttf');
+}
+
+@font-face {
+    font-family: "interBlack";
+    src: url('./assets/Fonts/Inter/Inter_28pt-Black.ttf');
+}
+
+@font-face {
+    font-family: "interBold";
+    src: url('./assets/Fonts/Inter/Inter_28pt-Bold.ttf');
+}
+
+@font-face {
+    font-family: "interMedium";
+    src: url('./assets/Fonts/Inter/Inter_28pt-Medium.ttf');
+}
+
+@font-face {
+    font-family: "interItalic";
+    src: url('./assets/Fonts/Inter/Inter_28pt-Italic.ttf');
+}
+
+@font-face {
+    font-family: "figtree";
+    src: url('./assets/Fonts/Figtree/Figtree-Regular.ttf');
+}
+
+@font-face {
+    font-family: "figtreeMedium";
+    src: url('./assets/Fonts/Figtree/Figtree-Medium.ttf');
+}
+
+@font-face {
+    font-family: "brass";
+    src: url('./assets/Fonts/BrassMono/BrassMono-Regular.ttf');
+}
+
+@font-face {
+    font-family: "brassBold";
+    src: url('./assets/Fonts/BrassMono/BrassMono-Bold.ttf');
+}
+
+@font-face {
+    font-family: "generalsans";
+    src: url('./assets/Fonts/GeneralSans/GeneralSans-Regular.otf');
+}
+
+@font-face {
+    font-family: "generalsansmedium";
+    src: url('./assets/Fonts/GeneralSans/GeneralSans-Medium.otf');
+}
+
+@font-face {
+    font-family: "generalsanssemibold";
+    src: url('./assets/Fonts/GeneralSans/GeneralSans-Semibold.otf');
+}
+
+@font-face {
+    font-family: "generalsansbold";
+    src: url('./assets/Fonts/GeneralSans/GeneralSans-Bold.otf');
+}
+
+@font-face {
+    font-family: "generalsanslight";
+    src: url('./assets/Fonts/GeneralSans/GeneralSans-Light.otf');
+}
+
+@font-face {
+    font-family: "geist";
+    src: url('./assets/Fonts/Giest/Geist-Regular.ttf');
+}
+
+@font-face {
+    font-family: "geistMedium";
+    src: url('./assets/Fonts/Giest/Geist-Medium.ttf');
+}
+
+@font-face {
+    font-family: "geistSemiBold";
+    src: url('./assets/Fonts/Giest/Geist-SemiBold.ttf');
+}
+
+@font-face {
+    font-family: "geistBold";
+    src: url('./assets/Fonts/Giest/Geist-Bold.ttf');
+}
